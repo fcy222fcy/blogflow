@@ -1,0 +1,59 @@
+<h2>这些页面想修成哪种视觉方向？</h2>
+<p class="subtitle">重点覆盖分类页空白、分类详情侧栏按钮、文章详情返回按钮、创作页文章信息和发布检查。</p>
+
+<div class="cards">
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="height:12px;width:48%;background:#1f6d5a;border-radius:999px;margin:12px"></div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 12px 12px">
+        <div style="height:72px;background:#fffaf5;border:1px solid #e7d9ce;border-radius:8px"></div>
+        <div style="height:72px;background:#fffaf5;border:1px solid #e7d9ce;border-radius:8px"></div>
+        <div style="height:72px;background:#fffaf5;border:1px solid #e7d9ce;border-radius:8px"></div>
+      </div>
+      <div style="display:grid;grid-template-columns:2fr 1fr;gap:10px;padding:0 12px 12px">
+        <div style="height:92px;background:#fffaf5;border:1px solid #e7d9ce;border-radius:8px"></div>
+        <div style="height:92px;background:#f6efe7;border:1px solid #e7d9ce;border-radius:8px"></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A. 保留当前风格，收紧层级</h3>
+      <p>继续用暖色卡片，但降低按钮体量、补齐空状态和辅助内容，改动最稳。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="display:flex;gap:6px;padding:12px">
+        <div style="height:24px;width:58px;background:#1f6d5a;border-radius:6px"></div>
+        <div style="height:24px;width:58px;background:#f6efe7;border-radius:6px"></div>
+        <div style="height:24px;width:58px;background:#f6efe7;border-radius:6px"></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1.45fr 0.8fr;gap:12px;padding:0 12px 12px">
+        <div style="display:grid;gap:8px">
+          <div style="height:44px;background:#fff;border:1px solid #ddd;border-radius:6px"></div>
+          <div style="height:44px;background:#fff;border:1px solid #ddd;border-radius:6px"></div>
+          <div style="height:44px;background:#fff;border:1px solid #ddd;border-radius:6px"></div>
+        </div>
+        <div style="height:148px;background:#fff;border:1px solid #ddd;border-radius:6px"></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B. 更像内容管理工具</h3>
+      <p>更紧凑、更清晰，侧栏改成检查清单和数据摘要，适合频繁写作和发布。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="height:78px;background:#efe7dc;margin:12px;border-radius:8px"></div>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:0 12px 12px">
+        <div style="height:88px;background:#fffaf5;border:1px solid #e7d9ce;border-radius:8px"></div>
+        <div style="height:88px;background:#fffaf5;border:1px solid #e7d9ce;border-radius:8px"></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C. 更像杂志阅读页</h3>
+      <p>分类页和详情页更有展示感，按钮更克制，但创作页仍需要单独工具化处理。</p>
+    </div>
+  </div>
+</div>

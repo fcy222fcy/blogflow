@@ -1,0 +1,18 @@
+server:
+  host: "127.0.0.1"
+  port: 8080
+
+mysql:
+  host: "127.0.0.1"
+  port: 3306
+  user: "root"
+  password: ""
+  database: "blog"
+  charset: "utf8mb4"
+
+log:
+  level: "info"
+
+jwt:
+  secret: "dev-secret-change-me"
+  expires_hours: 24
