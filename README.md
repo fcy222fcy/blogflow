@@ -150,8 +150,8 @@ blogflow/
 
 - 项目地址：[GitHub Repository](https://github.com/your-username/blogflow)
 - 问题反馈：[Issues](https://github.com/your-username/blogflow/issues)
-- 邮箱：your-email@example.com
+- 邮箱：3181088318@qq.com
 
 ---
 
-**Built with ❤️ using Claude Code**
+**Built with ❤️ using Claude Code And Codex**
